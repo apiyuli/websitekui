@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Websiteku</title>
+    <style>
+        /* Reset dan dasar */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #7FFFD4, #40E0D0);
+            color: #333;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: #ffffffdd;
+            max-width: 600px;
+            width: 100%;
+            border-radius: 15px;
+            padding: 30px 40px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        h1 {
+            color: #007ACC;
+            margin-bottom: 15px;
+            font-size: 2.8rem;
+            letter-spacing: 1.5px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        h2 {
+            color: #007ACC;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #007ACC;
+            padding-bottom: 5px;
+            font-size: 1.8rem;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 30px;
+            text-align: left;
+            font-size: 1.1rem;
+            color: #444;
+        }
+
+        ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        ul li:last-child {
+            border-bottom: none;
+        }
+
+        img {
+            width: 180px;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            p, ul li {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Website Perkenalan Diri</h1>
+        <p>Halo teman, selamat datang di websisteku!</p>
+        <h2>Identitas:</h2>
+        <ul>
+            <li><strong>Nama:</strong> Galih Rangga M</li>
+            <li><strong>Alamat:</strong> Wonotherland</li>
+            <li><strong>Hobi:</strong> Mancing Perkoro</li>
+        </ul>
+        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkN5BuDgn6Dw1-hvxJkyRFb9745LipSJY7GzpsvKcQIv2jzmc6ZPlUIhR6W5xixSTqOrW_wjQgygDzdJHHaE_KxyuxIBYejcf7a7LK_LVO" alt="Foto Galih Rangga M" />
+    </div>
+</body>
+</html>
